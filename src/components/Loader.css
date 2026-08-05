@@ -1,0 +1,126 @@
+/* Fade-in & Scale Animation */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Spinner Rotation */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Centered Loader Container */
+.loader-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 65vh;
+    animation: fadeInScale 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    padding: 32px;
+}
+
+/* Modern Spinner */
+.spinner-wrapper {
+    position: relative;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 20px;
+}
+
+.spinner {
+    width: 100%;
+    height: 100%;
+    border: 4px solid rgba(37, 99, 235, 0.12);
+    border-top: 4px solid var(--primary);
+    border-right: 4px solid #7c3aed;
+    border-radius: 50%;
+    animation: spin 0.9s cubic-bezier(0.6, 0.2, 0.4, 0.9) infinite;
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.15);
+}
+
+/* Loader Text */
+.loader-text {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+/* Centered Error Container */
+.error-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 65vh;
+    padding: 24px;
+    animation: fadeInScale 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Error Card */
+.error-card {
+    background: var(--surface-card);
+    border: 1px solid #fee2e2;
+    border-radius: var(--radius-lg);
+    padding: 40px 32px;
+    max-width: 440px;
+    width: 100%;
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+}
+
+.error-icon {
+    font-size: 3rem;
+    margin-bottom: 12px;
+    display: inline-block;
+    filter: drop-shadow(0 4px 10px rgba(239, 68, 68, 0.15));
+}
+
+.error-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #dc2626;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.02em;
+}
+
+.error-message {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin: 0 0 24px 0;
+    line-height: 1.5;
+}
+
+/* Retry Button */
+.retry-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: var(--primary-gradient);
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-full);
+    padding: 12px 28px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+    transition: var(--transition);
+}
+
+.retry-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+}

@@ -1,0 +1,75 @@
+/* Pagination Container */
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin: 48px 0 24px 0;
+}
+
+/* Modern Gradient Pagination Buttons */
+.pagination-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--primary-gradient);
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-full);
+    padding: 10px 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+    transition: var(--transition);
+    outline: none;
+}
+
+.pagination-arrow {
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+}
+
+/* Hover Effect on Active Buttons */
+.pagination-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+}
+
+.pagination-button:hover:not(:disabled) .pagination-arrow {
+    transform: scale(1.15);
+}
+
+.pagination-button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* Disabled Button State */
+.pagination-button:disabled {
+    background: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+/* Page Indicator Badge */
+.page-indicator-badge {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-full);
+    padding: 8px 18px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    box-shadow: var(--shadow-xs);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.page-number-active {
+    color: var(--primary);
+    font-weight: 700;
+}
